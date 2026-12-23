@@ -77,6 +77,21 @@ window.SITE = {
       images: ["images/sheetscale-map.jpg", "images/sheetscale-home.jpg"]
     },
     {
+      id: "carga",
+      title: "Carga Preciosa",
+      status: "Prototype - Try it",
+      color: "teal",
+      summary: "A 3D driving game. Drive an old pickup with a crowd standing in the back between Marcala and Cabañas on steep, muddy mountain roads, and keep enough people aboard. Colorful illustrated look, original ranchera music, and it plays with a keyboard, touch or a gamepad.",
+      details: "One old pickup. One bad road. Everybody standing in the back.",
+      what: ["Two routes: uphill to Cabañas (mostly mud) or downhill to Marcala"],
+      how: ["Built with Claude"],
+      statusLong: "Prototype",
+      link: "https://claude.ai/artifact/PNkpDcTsuYNe8PBzMg1pFh",
+      linkLabel: "Click Here to Play",
+      tileImages: ["images/carga-preciosa-start.jpg", "images/carga-preciosa-boarding.jpg"],
+      images: ["images/carga-preciosa-start.jpg", "images/carga-preciosa-boarding.jpg"]
+    },
+    {
       id: "math",
       title: "Math Mystics",
       status: "On the App Store · V2 in progress",
